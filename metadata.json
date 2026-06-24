@@ -1,0 +1,6 @@
+{
+  "name": "Quản lý lớp học 4 tuổi A - cô Hạnh",
+  "description": "Hệ sinh thái Quản lý Mầm non Thông minh - Kết nối Nhà trường, Giáo viên và Phụ huynh bằng trí tuệ nhân tạo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
